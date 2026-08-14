@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluación - Soluciones Químicas</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1, h2 { color: #2c3e50; }
+        .question { margin-bottom: 20px; }
+        .options { margin-left: 20px; }
+        table { border-collapse: collapse; margin-top: 10px; width: 100%; }
+        td, th { border: 1px solid #ccc; padding: 8px; }
+        .header { margin-bottom: 30px; }
+        button { padding: 10px 20px; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<h1>Evaluación: Soluciones Químicas</h1>
+
+<form action="#" method="post">
+
+<!-- Datos del estudiante -->
+<div class="header">
+    <label><strong>Nombre del estudiante:</strong></label><br>
+    <input type="text" name="nombre" required style="width: 300px; padding: 5px;">
+</div>
+
+<!-- Selección múltiple -->
+<h2>Selección múltiple</h2>
+
+<div class="question">
+    <p>1. ¿Qué define mejor una solución química?</p>
+    <div class="options">
+        <input type="radio" name="q1" required> Mezcla heterogénea<br>
+        <input type="radio" name="q1"> Sustancia pura<br>
+        <input type="radio" name="q1"> Mezcla homogénea de dos o más sustancias<br>
+        <input type="radio" name="q1"> Compuesto químico
+    </div>
+</div>
+
+<div class="question">
+    <p>2. ¿Cuál es el soluto en una solución?</p>
+    <div class="options">
+        <input type="radio" name="q2" required> La sustancia en mayor proporción<br>
+        <input type="radio" name="q2"> La sustancia que disuelve<br>
+        <input type="radio" name="q2"> La sustancia en menor proporción<br>
+        <input type="radio" name="q2"> El recipiente
+    </div>
+</div>
+
+<div class="question">
+    <p>3. ¿Qué unidad se usa comúnmente para expresar concentración molar?</p>
+    <div class="options">
+        <input type="radio" name="q3" required> g/L<br>
+        <input type="radio" name="q3"> mol/L<br>
+        <input type="radio" name="q3"> % m/m<br>
+        <input type="radio" name="q3"> ppm
+    </div>
+</div>
+
+<!-- Preguntas abiertas -->
+<h2>Preguntas abiertas</h2>
+
+<div class="question">
+    <p>4. Explique la diferencia entre una solución saturada y una sobresaturada.</p>
+    <textarea name="q4" rows="4" cols="80" required></textarea>
+</div>
+
+<div class="question">
+    <p>5. Describa un ejemplo de solución aplicada en ingeniería civil.</p>
+    <textarea name="q5" rows="4" cols="80" required></textarea>
+</div>
+
+<!-- Verdadero/Falso -->
+<h2>Falso y Verdadero</h2>
+
+<div class="question">
+    <p>6. Una solución siempre es homogénea.</p>
+    <input type="radio" name="q6" required> Verdadero
+    <input type="radio" name="q6"> Falso
+</div>
+
+<div class="question">
+    <p>7. El solvente es la sustancia en menor proporción.</p>
+    <input type="radio" name="q7" required> Verdadero
+    <input type="radio" name="q7"> Falso
+</div>
+
+<div class="question">
+    <p>8. La molaridad depende del volumen de la solución.</p>
+    <input type="radio" name="q8" required> Verdadero
+    <input type="radio" name="q8"> Falso
+</div>
+
+<!-- Relacionar columnas -->
+<h2>Relacionar columnas</h2>
+
+<div class="question">
+    <p>9. Relacione los conceptos con su definición:</p>
+    <table>
+        <tr>
+            <th>Concepto</th>
+            <th>Seleccione</th>
+        </tr>
+        <tr>
+            <td>Soluto</td>
+            <td>
+                <select name="q9_a" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Sustancia que disuelve</option>
+                    <option value="2">Sustancia disuelta</option>
+                    <option value="3">Cantidad de soluto en solución</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Solvente</td>
+            <td>
+                <select name="q9_b" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Sustancia que disuelve</option>
+                    <option value="2">Sustancia disuelta</option>
+                    <option value="3">Cantidad de soluto en solución</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Concentración</td>
+            <td>
+                <select name="q9_c" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Sustancia que disuelve</option>
+                    <option value="2">Sustancia disuelta</option>
+                    <option value="3">Cantidad de soluto en solución</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="question">
+    <p>10. Relacione el tipo de concentración con su descripción:</p>
+    <table>
+        <tr>
+            <th>Tipo</th>
+            <th>Seleccione</th>
+        </tr>
+        <tr>
+            <td>Molaridad</td>
+            <td>
+                <select name="q10_a" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Moles de soluto por litro de solución</option>
+                    <option value="2">Gramos de soluto en 100 g de solución</option>
+                    <option value="3">Partes por millón</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>% masa</td>
+            <td>
+                <select name="q10_b" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Moles de soluto por litro de solución</option>
+                    <option value="2">Gramos de soluto en 100 g de solución</option>
+                    <option value="3">Partes por millón</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>ppm</td>
+            <td>
+                <select name="q10_c" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="1">Moles de soluto por litro de solución</option>
+                    <option value="2">Gramos de soluto en 100 g de solución</option>
+                    <option value="3">Partes por millón</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<!-- Botón de envío -->
+<div style="margin-top: 30px;">
+    <button type="submit">Enviar examen</button>
+</div>
+
+</form>
+
+</body>
+</html>
